@@ -15,3 +15,6 @@ ENV/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# .env secrets file
+.env
